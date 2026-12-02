@@ -57,22 +57,7 @@ Executa os notebooks pela seguinte ordem sequencial:
    * Lê `data/processed/household_power_consumption_tratado.csv` e agrega as submedições ao nível horário (kWh).
    * Treina e compara **Random Forest**, **XGBoost** e **MLP** (com validação `TimeSeriesSplit`) para prever o consumo das 3 submedições usando apenas variáveis temporais e feriados.
   
-Dashboard LusoEnergia
 
-Painel interativo com quatro secções: visão geral e qualidade dos dados, padrões de consumo (sazonalidade e PCA), previsão do dia seguinte e monitorização do fluxo com alarmes.
-
-Instalação
-
-Dentro do ambiente virtual do projeto, depois de instalar ../requirements.txt:
-
-bash
-pip install -r dashboard/requirements.txt
-Execução
-
-A partir da pasta raiz do projeto (onde está o README.md principal e a pasta data/):
-
-bash
-streamlit run dashboard/app.py
 
 O painel procura automaticamente data/processed/household_power_consumption_tratado.csv, gerado por carregar_dados.ipynb. Se o ficheiro não for encontrado, a barra lateral permite carregá-lo no browser.
 
